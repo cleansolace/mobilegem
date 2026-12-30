@@ -8,7 +8,7 @@ Tuesday Noon Rush
 6,37,28,73,82
 47,69,33,56,74
 
-VAG Monday
+VAG Tuesday
 2026-12-29
 79,66,74,89,2
 33,27,68,52,29
